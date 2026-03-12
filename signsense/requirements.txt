@@ -1,0 +1,19 @@
+# SignSense — Python Dependencies
+
+# Web framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+
+# Data validation
+pydantic==2.6.1
+
+# Deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Computer vision
+opencv-python>=4.9.0
+numpy>=1.24.0
+
+# CORS support (included in fastapi)
+python-multipart==0.0.7

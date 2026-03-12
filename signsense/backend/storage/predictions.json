@@ -1,0 +1,107 @@
+[
+  {
+    "id": "8c4c0504-3d66-4704-b305-a79d7c8491db",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1719,
+    "timestamp": "2026-03-12T12:49:01.230995"
+  },
+  {
+    "id": "b253d69e-27ab-49f3-8154-ee93daf0df6c",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1708,
+    "timestamp": "2026-03-12T12:49:01.626082"
+  },
+  {
+    "id": "af023924-ab47-4304-bd6d-ab06ddb686b4",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1703,
+    "timestamp": "2026-03-12T12:49:02.025833"
+  },
+  {
+    "id": "0644799e-c68f-4a80-a6ca-7be9c9a28f2d",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1706,
+    "timestamp": "2026-03-12T12:49:02.456228"
+  },
+  {
+    "id": "9941255e-d6a0-47fa-975d-77b91a7b7319",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1729,
+    "timestamp": "2026-03-12T12:49:09.416019"
+  },
+  {
+    "id": "0e3a058f-1bd4-434e-938c-59eb1d99da12",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1723,
+    "timestamp": "2026-03-12T12:49:09.815920"
+  },
+  {
+    "id": "c7a6af50-db76-429a-a1a6-938181f9f3dd",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1711,
+    "timestamp": "2026-03-12T12:49:10.218205"
+  },
+  {
+    "id": "d8569903-781f-4d3a-a7e1-b5638b841a06",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1714,
+    "timestamp": "2026-03-12T12:49:10.662481"
+  },
+  {
+    "id": "71670450-51c1-46cd-b63c-43d3ea97f38e",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1715,
+    "timestamp": "2026-03-12T12:49:11.056796"
+  },
+  {
+    "id": "9ff9b3ca-9ba3-4291-84a1-dba1636a14e3",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1748,
+    "timestamp": "2026-03-12T12:49:11.462642"
+  },
+  {
+    "id": "30dca47c-c768-4a9d-adaa-b13b6cab3033",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.175,
+    "timestamp": "2026-03-12T12:49:11.815996"
+  },
+  {
+    "id": "5afd9b25-efaa-46cb-9ede-d02fb816af45",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1683,
+    "timestamp": "2026-03-12T12:49:12.248261"
+  },
+  {
+    "id": "5a409bf6-dbc6-481a-bff6-6b5b1d5316ec",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1653,
+    "timestamp": "2026-03-12T12:49:12.622620"
+  },
+  {
+    "id": "2836d165-adf0-4920-b0f5-f2ba646632df",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1689,
+    "timestamp": "2026-03-12T12:49:13.076764"
+  },
+  {
+    "id": "a2497070-0856-40cc-98fc-be5023015851",
+    "user_id": "anonymous",
+    "predicted_sign": "J",
+    "confidence_score": 0.1692,
+    "timestamp": "2026-03-12T12:49:13.438204"
+  }
+]

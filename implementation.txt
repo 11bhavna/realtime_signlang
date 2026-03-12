@@ -1,0 +1,38 @@
+User
+  ↓
+Webcam Capture (React Frontend)
+  ↓
+Live Video Stream
+  ↓
+Frame Extraction
+  ↓
+FastAPI Backend API
+  ↓
+Frame Preprocessing (OpenCV)
+   • Hand Detection
+   • Hand Segmentation
+   • Noise Reduction
+   • Frame Resizing (64x64)
+   • Pixel Normalization
+  ↓
+Capsule Network Model
+   • Convolution Layer
+   • Primary Capsules
+   • Digit Capsules
+   • Dynamic Routing Algorithm
+  ↓
+Gesture Prediction
+  ↓
+Prediction Confidence Calculation
+  ↓
+Prediction Logging (JSON Storage)
+   • users.json
+   • predictions.json
+   • sessions.json
+  ↓
+Prediction Response API
+  ↓
+React Frontend Interface
+   • Display Detected Sign
+   • Show Confidence Score
+   • Update Prediction History
